@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int num1, num2, sum;
+    int num1, num2, sums;
 
     // Ask the user for input
     printf("Enter the first number: ");
@@ -11,10 +11,10 @@ int main() {
     scanf("%d", &num2);
 
     // Calculate the sum
-    sum = num1 + num2;
+    sums = num1 + num2;
 
     // Display the result
-    printf("The sum of %d and %d is %d\n", num1, num2, sum);
+    printf("The sum of %d and %d is %d\n", num1, num2, sums);
 
     return 0;
 }
